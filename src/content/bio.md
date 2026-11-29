@@ -11,11 +11,18 @@ I'm currently a Research Fellow at SPAR (Fall 2026), working with Amritanshu Pra
 
 Research interests
 
-- Collusion among LLM agents
-- Bargaining, escalation, and cooperation failures between AI agents
-- MARL dynamics and collective agency
+- How can agents be cooperative toward humans and legitimate counterparts yet resist cooperating against oversight? Bargaining, escalation, and cooperation failures between AI agents
+- What are the necessary conditions for a stable democratic (everyone have access to) ASI equilibrium? Instututions, organizations and technology
+- MARL dynamics, collective agency, selection dynamics, and training away collusion
 
 I bring economics, political economy, and game theory to these problems. I'm in the final year of my bachelor's in Economics at UANL (Universidad Autónoma de Nuevo León), and I hold a Technical Diploma in Computer Systems, so I build and run my own experimental infrastructure.
+
+Studying:
+
+- Game Theory & Mechanism Design
+- Political Economy
+- Econometrics (Causal Infernce)
+- Reinforcement Learning
 
 This blog holds everything I write. Technical posts also appear on LessWrong, and accessible ones on Medium and Substack.
 
