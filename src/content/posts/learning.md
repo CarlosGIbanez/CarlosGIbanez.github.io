@@ -51,7 +51,7 @@ You see, learning is the process of building _mental models_ - the creation and 
 ![Deep_Processing](../../assets/images/Deep_Processing.png)
 _Bloom's & SOLO Taxonomy Hierarchies, by Jessica Brand_
 
-Suppose you want to do a multiplication like 9x7, you know by memory (or by calculator) that the answer is 63, and if I ask you "why is that?" you will probably answer something similar to "because 63 is 7 times 9, or 9 times 7", but what knowledge, what mental models are behind this assertion? You probably didn't remember explicitly that the definition of a multiplication is a "repeated addition of equal groups" (in this case, 9x7 = 9+9+9+9+9+9+9), or that the multiplication has the commutative propertt, which makes 9x7=7x9.
+Suppose you want to do a multiplication like 9x7, you know by memory (or by calculator) that the answer is 63, and if I ask you "why is that?" you will probably answer something similar to "because 63 is 7 times 9, or 9 times 7", but what knowledge, what mental models are behind this assertion? You probably didn't remember explicitly that the definition of a multiplication is a "repeated addition of equal groups" (in this case, 9x7 = 9+9+9+9+9+9+9), or that the multiplication has the commutative property, which makes 9x7=7x9.
 
 You didn't have to explicitly remember the concept of "addition" to use it in a multiplication, this is essentially how _higher-order learning works_. The "simpler" mental models are used by your brain unconsciously while you recall more complex ones.
 
